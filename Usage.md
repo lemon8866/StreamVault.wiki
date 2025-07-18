@@ -99,7 +99,6 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 - 目前为测试功能
 
 **5. YT-DLP模式：**
-- 配置下载引擎模式
 - 默认模式只支持YouTube、X、Instagram
 - 选择优选内置备选全量后，除哔哩哔哩、快手、抖音以外的所有平台均通过yt-dlp处理
 - 具体支持参考：[yt-dlp支持列表](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
