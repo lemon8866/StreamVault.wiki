@@ -138,7 +138,7 @@ docker run --name stream-vault -d -p 28083:28081 ^
 6. 点击「下载」按钮，等待镜像下载完成
 
 
-![飞牛NAS Docker镜像搜索演示](https://imgur.com/a/Gyd7y9I)
+![飞牛NAS Docker镜像搜索演示](https://imgur.com/a/Gyd7y9I.png)
 
 ### 步骤二：配置容器
 
@@ -148,7 +148,7 @@ docker run --name stream-vault -d -p 28083:28081 ^
 2. 点击「运行」按钮
 3. 根据需要选择是否开启「开机自启」
 
-![飞牛NAS Docker容器运行配置](https://imgur.com/tbvn2XD)
+![飞牛NAS Docker容器运行配置](https://imgur.com/tbvn2XD.png)
 
 #### 2. 端口配置
 
@@ -157,7 +157,7 @@ docker run --name stream-vault -d -p 28083:28081 ^
 3. 主机端口：`29091`（可自定义）
 4. 协议：`TCP`
 
-![飞牛NAS Docker端口配置](https://imgur.com/LnlVMCm)
+![飞牛NAS Docker端口配置](https://imgur.com/LnlVMCm.png)
 
 #### 3. 存储位置配置
 

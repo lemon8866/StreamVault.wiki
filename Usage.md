@@ -17,7 +17,7 @@
 
 在访问Web界面前，请先确认StreamVault容器已成功启动。您应该能在容器日志中看到类似以下的成功启动信息：
 
-![容器启动成功日志参考](https://imgur.com/NGpRWto)
+![容器启动成功日志参考](https://imgur.com/NGpRWto.png)
 
 
 ### 步骤二：访问Web界面
@@ -50,7 +50,7 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 
 登录成功后，为了系统安全，强烈建议进行以下用户管理操作：
 
-![用户管理界面](https://imgur.com/yDRjETw)
+![用户管理界面](https://imgur.com/yDRjETw.png)
 
 **1. 创建新用户账户：**
 - 进入「用户管理」页面
@@ -75,7 +75,7 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 
 完成用户管理后，需要进行系统配置以确保StreamVault正常工作：
 
-![系统配置界面](https://imgur.com/kMet5C3)
+![系统配置界面](https://imgur.com/kMet5C3.png)
 
 ### 基础配置
 
