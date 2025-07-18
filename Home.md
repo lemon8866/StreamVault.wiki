@@ -1,11 +1,14 @@
 # StreamVault Wiki
 
+> **📝 声明：本文档全部由AI创作完成**
+
+
 StreamVault 是一个多平台视频下载整合方案，支持通过小程序、快捷指令、API、WEB 等多种方式提交下载任务。
 
 ## 📚 文档导航
 
 - [安装指南](Installation)
-- [使用方法(没写)](Usage)
+- [使用方法(写了一点)](Usage)
 - [API 文档](API-Reference)
 - [常见问题](FAQ)
 
