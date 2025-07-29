@@ -150,6 +150,15 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 - 有兴趣的用户可自行研究相关配置
 - 非必要情况下请勿修改此配置
 
+**关于Aria2支持：**
+- Aria2在原版spirit上是完全支持的
+- 后续重做后相关代码未发生任何变动，理论上还是可以使用的
+- 由于目前暂时未完成测试Aria2，故本处不优先推荐Aria2
+- 以下提供三张配置图仅供参考：
+  - [系统内下载器配置](https://i.imgur.com/4LuV7ie.png)
+  - [Aria2映射配置](https://i.imgur.com/t9XQp5C.png)
+  - [StreamVault映射配置参考](https://i.imgur.com/bxJ9Jdi.png)
+
 ## 📱 提交视频链接
 
 完成系统配置后，您可以通过多种方式提交视频链接进行下载：
