@@ -157,12 +157,15 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 - 以下提供三张配置图仅供参考：
 
 **系统内下载器配置：**
+
 <img src="https://i.imgur.com/4LuV7ie.png" alt="系统内下载器配置" width="600">
 
 **Aria2映射配置：**
+
 <img src="https://i.imgur.com/t9XQp5C.png" alt="Aria2映射配置" width="600">
 
 **StreamVault映射配置参考：**
+
 <img src="https://i.imgur.com/bxJ9Jdi.png" alt="StreamVault映射配置参考" width="600">
 
 ## 📱 提交视频链接
