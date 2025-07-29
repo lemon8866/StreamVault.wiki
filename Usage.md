@@ -155,9 +155,15 @@ http://飞牛NAS-IP:自定义端口/admin/admin
 - 后续重做后相关代码未发生任何变动，理论上还是可以使用的
 - 由于目前暂时未完成测试Aria2，故本处不优先推荐Aria2
 - 以下提供三张配置图仅供参考：
-  - [系统内下载器配置](https://i.imgur.com/4LuV7ie.png)
-  - [Aria2映射配置](https://i.imgur.com/t9XQp5C.png)
-  - [StreamVault映射配置参考](https://i.imgur.com/bxJ9Jdi.png)
+
+**系统内下载器配置：**
+![系统内下载器配置](https://i.imgur.com/4LuV7ie.png)
+
+**Aria2映射配置：**
+![Aria2映射配置](https://i.imgur.com/t9XQp5C.png)
+
+**StreamVault映射配置参考：**
+![StreamVault映射配置参考](https://i.imgur.com/bxJ9Jdi.png)
 
 ## 📱 提交视频链接
 
